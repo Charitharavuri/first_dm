@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 this is the 2nd file
+=======
+branche khaksfcdbkjuoy
+>>>>>>> v1
